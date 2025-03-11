@@ -1,0 +1,39 @@
+{
+    "2025-03-02_HandKAchip - Cembio vs PA14": {
+        "base_dir": "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/",
+        "sample_map": {
+            "IP-2025-03-02_HandKAchip - Cembio vs PA14-Scene-3-C3-03.czi": "pmk-1_op50",
+            "IP-2025-03-02_HandKAchip - Cembio vs PA14-Scene-2-C5-02.czi": "qz0_cembio",
+            "IP-2025-03-02_HandKAchip - Cembio vs PA14-Scene-1-C6-01.czi": "qz0_op50",
+            "IP-2025-03-10_ref_imgs-Scene-4-Blank-04.czi": "blank",
+            "IP-2025-03-10_ref_imgs-Scene-1-C9-01.czi" : "c9",
+            "IP-2025-03-10_ref_imgs-Scene-2-C8-02.czi": "c8",
+            "IP-2025-03-10_ref_imgs-Scene-3-C7-03.czi": "c7",
+            "IP-2025-03-10_ref_imgs-Scene-5-C10-05.czi": "c10"
+        },
+        "darkfield_path": [
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2024-09-27_image 2 species gut colonization in QZ0/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
+        ],
+        "gfp_path": [
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_GFP_flatfield_30ms_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_GFP_flatfield_30ms_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_GFP_flatfield_30ms_3-OME TIFF-Export-03.ome.tiff",
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_GFP_flatfield_30ms_4-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_GFP_flatfield_30ms_5-OME TIFF-Export-05.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_RFP_flatfield_100ms_1-OME TIFF-Export-06.ome.tiff",
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_RFP_flatfield_100ms_2-OME TIFF-Export-07.ome.tiff",
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_RFP_flatfield_100ms_3-OME TIFF-Export-08.ome.tiff",
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_RFP_flatfield_100ms_4-OME TIFF-Export-09.ome.tiff",
+            "/Volumes/VN_T7/2025-03-02_HandKAchip - Cembio vs PA14/exported/2025-03-10_RFP_flatfield_100ms_5-OME TIFF-Export-10.ome.tiff"
+        ],
+        "ref_sample": "qz0_op50_T=19",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": false,
+        "crop_stitched": true
+    }
+}
