@@ -35,7 +35,7 @@
         "correct_tiles": false,
         "stitch_tiles": false,
         "crop_stitched": false,
-        "comment": "wrong strain used for pmk1"
+        "comments": "wrong strain used for pmk1"
     },
     "2025-03-13_HandKAchip-cembio_vs_pa14": {
         "base_dir": "/Volumes/VN_T7/2025-03-13_HandKAchip-cembio_vs_pa14/",
@@ -70,22 +70,18 @@
         "correct_tiles": false,
         "stitch_tiles": false,
         "crop_stitched": false,
-        "comment": "wrong strain used for pmk1"
+        "comments": "wrong strain used for pmk1"
     },
-    "2025-06-20_handKAchip": {
+    "2025-06-20_handKAchip_0": {
         "base_dir": "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/",
         "sample_map": {
-            "IP-2025-03-13_HandKAchip-cembio_vs_pa14-Scene-1-C9-01.czi":"pmk-1_op50",
-            "IP-2025-03-13_HandKAchip-cembio_vs_pa14-Scene-2-C8-02.czi":"qz0_cembio",
-            "IP-2025-03-13_HandKAchip-cembio_vs_pa14-Scene-3-C10-03.czi":"pmk-1_cembio",
-            "IP-2025-03-13_HandKAchip-cembio_vs_pa14-Scene-4-C7-04.czi":"qz0_op50",
-            "IP-2025-03-13_HandKAchip-cembio_vs_pa14-Scene-5-Blank-05.czi":"blank"
+            "IP-2025-06-20_handKAchip_2-Scene-1-Blank-01.czi":"blank_0",
+            "IP-2025-06-20_handKAchip_2-Scene-2-TR2-02.czi":"qz0_cembio_0",
+            "IP-2025-06-20_handKAchip_2-Scene-3-TR1-03.czi":"qz0_op50_0",
+            "IP-preview-Scene-2-Preview-Scan-TR2-02.czi":"qz0_cembio_preview",
+            "IP-preview-Scene-3-Preview-Scan-TR1-03.czi":"qz0_op50_preview"
         },
-        "darkfield_path": [
-            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2024-09-29_darkfield_1-OME TIFF-Export-01.ome.tiff",
-            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2024-09-29_darkfield_2-OME TIFF-Export-02.ome.tiff",
-            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2024-09-29_darkfield_3-OME TIFF-Export-03.ome.tiff"
-        ],
+        "darkfield_path": [],
         "gfp_path": [
             "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_GFP_flatfield_6ms_1-OME TIFF-Export-01.ome.tiff",
             "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_GFP_flatfield_6ms_2-OME TIFF-Export-02.ome.tiff",
@@ -100,10 +96,40 @@
             "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_RFP_flatfield_15ms_4-OME TIFF-Export-09.ome.tiff",
             "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_RFP_flatfield_15ms_5-OME TIFF-Export-10.ome.tiff"
         ],
-        "ref_sample": "",
+        "ref_sample": "qz0_op50_2_T=0",
         "export_tiles": false,
         "correct_tiles": false,
-        "stitch_tiles": false,
-        "crop_stitched": false
+        "stitch_tiles": true,
+        "crop_stitched": true
+    },
+    "2025-06-20_handKAchip_1": {
+        "base_dir": "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/",
+        "sample_map": {
+            "IP-hk_6_24_25_restart_2-Scene-1-TR2-01.czi":"qz0_cembio_2",
+            "IP-hk_6_24_25_restart_2-Scene-2-Blank-02.czi":"blank_2",
+            "IP-hk_6_24_25_restart_2-Scene-3-TR1-03.czi":"qz0_op50_2",
+            "hk_6_23_25_restart_block2_TR1.czi":"qz0_op50_1",
+            "hk_6_23_25_restart_block2_TR2.czi":"qz0_cembio_1"
+        },
+        "darkfield_path": [],
+        "gfp_path": [
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_GFP_flatfield_6ms_1-OME TIFF-Export-01.ome.tiff",
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_GFP_flatfield_6ms_2-OME TIFF-Export-02.ome.tiff",
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_GFP_flatfield_6ms_3-OME TIFF-Export-03.ome.tiff",
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_GFP_flatfield_6ms_4-OME TIFF-Export-04.ome.tiff",
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_GFP_flatfield_6ms_5-OME TIFF-Export-05.ome.tiff"
+        ],
+        "rfp_path": [
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_RFP_flatfield_15ms_1-OME TIFF-Export-06.ome.tiff",
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_RFP_flatfield_15ms_2-OME TIFF-Export-07.ome.tiff",
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_RFP_flatfield_15ms_3-OME TIFF-Export-08.ome.tiff",
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_RFP_flatfield_15ms_4-OME TIFF-Export-09.ome.tiff",
+            "/Volumes/VN_T5_EVO/2025-06-20_handKAchip/exported/2025-06-26_RFP_flatfield_15ms_5-OME TIFF-Export-10.ome.tiff"
+        ],
+        "ref_sample": "qz0_op50_2_T=0",
+        "export_tiles": false,
+        "correct_tiles": false,
+        "stitch_tiles": true,
+        "crop_stitched": true
     }
 }

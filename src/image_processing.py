@@ -61,7 +61,13 @@ def make_ref_imgs(exp_dict, bf_dir):
 
     # read in darkfield and get median for each pixel location
     darkfields = np.array([tifffile.imread(d).astype(np.float32) for d in darkfield_path])
-    darkfield = np.median(darkfields, axis=0)
+    test_img_shape = tifffile.imread(bf_fh[0]).shape
+    #print(test_img_shape)
+    #print(darkfields.shape)
+    if len(darkfields.shape) < 3:
+        darkfield = np.zeros(test_img_shape)
+    else:
+        darkfield = np.median(darkfields, axis=0)
 
     # subtract darkfield from flatfield references and get median intensity or each pixel or average pixel intensities using guassian blur
     ref_bf = import_and_process_flatfield_refs(bf_fh, darkfield[0])
