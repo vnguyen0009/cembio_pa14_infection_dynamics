@@ -184,3 +184,6 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+# Figures live in the OneDrive data_dir, not the repo
+reports/figures/*
+!reports/figures/.gitkeep
