@@ -1,0 +1,41 @@
+# Main analysis environment: image processing, quantification, statistics, model fits and figures.
+# Worm segmentation (wormYOLO) uses environment-wormyolo.yml. Exact Windows builds: environments/.
+name: cembio-range-expansion
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11.9
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - pandas=2.3.3
+  - statsmodels=0.14.6
+  - scikit-image=0.26.0
+  - scikit-learn=1.8.0
+  - numba=0.65.1
+  - joblib=1.5.3
+  - tifffile=2026.3.3
+  - pillow=12.2.0
+  - matplotlib=3.10.9
+  - seaborn=0.13.2
+  - openpyxl=3.1.5
+  - tqdm=4.68.1
+  - loguru=0.7.3
+  - python-dotenv=1.2.2
+  - typer=0.26.7
+  - ipykernel=6.31.0
+  - jupyter_client=8.9.0
+  - pyimagej=1.8.0
+  - scyjava=1.12.5
+  - openjdk=11
+  - maven=3.9.16
+  - napari=0.7.0
+  - pyside6=6.11.0
+  - pyqt=5.15.11
+  - pip
+  - pip:
+      - opencv-python==4.13.0.92
+      - aicspylibczi==4.0.1
+      - microfilm==0.3.0
+      - matplotlib-scalebar==0.9.0
+      - -e .

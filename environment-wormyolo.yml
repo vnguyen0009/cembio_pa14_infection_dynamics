@@ -1,0 +1,32 @@
+# Worm segmentation environment: wormYOLO training/inference and napari annotation
+# (notebooks with the wormyolo-napari kernel: 0.05, 0.11, 1.04, 1.11, 2.07, 2.09).
+# wormYOLO is an AGPL-3.0 fork of Ultralytics 8.3.3, installed from its repository at a fixed commit.
+# CUDA 11.8 build; for CPU-only, drop pytorch-cuda and add cpuonly from the pytorch channel.
+name: wormyolo
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.8.20
+  - pytorch=2.4.1
+  - torchvision=0.19.1
+  - pytorch-cuda=11.8
+  - numpy=1.24.4
+  - scipy=1.10.1
+  - pandas=2.0.3
+  - scikit-image=0.19.3
+  - py-opencv=4.10.0
+  - tifffile=2020.6.3
+  - pillow=10.4.0
+  - matplotlib-base=3.7.3
+  - seaborn=0.13.2
+  - pyyaml=6.0.2
+  - tqdm=4.67.1
+  - napari=0.4.19
+  - pyqt=5.15.9
+  - ipykernel=6.29.5
+  - pip
+  - pip:
+      - "git+https://github.com/1490560350/WormYOLO-Count.git@5c9f9d398a464592bda995b28fe508dbc7700ff5#subdirectory=WormYOLO"

@@ -1,5 +1,15 @@
 # Data
 /data/
+/models/*
+!/models/.gitkeep
+# production wormYOLO checkpoint (1.04) is tracked; all other runs are ignored
+!/models/wormyolo/
+/models/wormyolo/*
+!/models/wormyolo/2026-09-16_11-28-46_cembio_gut_colonization_bbbc010_assisted_pretrain_combined_dataset/
+/models/wormyolo/2026-09-16_11-28-46_cembio_gut_colonization_bbbc010_assisted_pretrain_combined_dataset/*
+!/models/wormyolo/2026-09-16_11-28-46_cembio_gut_colonization_bbbc010_assisted_pretrain_combined_dataset/weights/
+/models/wormyolo/2026-09-16_11-28-46_cembio_gut_colonization_bbbc010_assisted_pretrain_combined_dataset/weights/*
+!/models/wormyolo/2026-09-16_11-28-46_cembio_gut_colonization_bbbc010_assisted_pretrain_combined_dataset/weights/best.pt
 
 # Mac OS-specific storage files
 .DS_Store

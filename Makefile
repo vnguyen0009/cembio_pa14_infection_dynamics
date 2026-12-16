@@ -46,9 +46,9 @@ format:
 ## Set up Python interpreter environment
 .PHONY: create_environment
 create_environment:
-	@bash -c "if [ ! -z `which virtualenvwrapper.sh` ]; then source `which virtualenvwrapper.sh`; mkvirtualenv $(PROJECT_NAME) --python=$(PYTHON_INTERPRETER); else mkvirtualenv.bat $(PROJECT_NAME) --python=$(PYTHON_INTERPRETER); fi"
-	@echo ">>> New virtualenv created. Activate with:\nworkon $(PROJECT_NAME)"
-	
+	conda env create -f environment.yml
+	conda env create -f environment-wormyolo.yml
+	@echo ">>> conda envs created. Activate with: conda activate cembio-range-expansion  (or: conda activate wormyolo)"
 
 
 
